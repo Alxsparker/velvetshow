@@ -27,7 +27,7 @@
 
 ## Facts
 
-- Platforms: Velvet Show, Velvet Visualizer and Velvet Light DJ are macOS apps (Velvet Visualizer: macOS 14 or newer). There is no Windows version of Velvet Visualizer yet.
+- Platforms: Velvet Show, Velvet Visualizer and Velvet Light DJ are macOS apps (Velvet Visualizer: macOS 14 or newer). Velvet Visualizer for iPad is a separate app (iPadOS 17 or newer). There is no Windows version of Velvet Visualizer yet.
 - Licences: one licence works on 2 Macs. 1.x updates are included.
 - Languages of the website: English, French, German, Spanish, Italian (see the language menu on each page).
 - [French home](https://velvetshow.app/fr/)
