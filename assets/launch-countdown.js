@@ -2,7 +2,7 @@
 // Date de fin : les codes de réduction EXMZU0OA (Visualizer), G4NDC3MQ (Show) et GXMJU1MG (Duo) expirent tous le 26/11/2026 à 00:00 UTC
 // (Visualizer lu dans Lemon Squeezy le 18/10/2026 ; Show et Duo lus le 30/10/2026).
 // Une date fixe, jamais remise à zéro : le compteur dit la vérité. Après cette date, les prix de la page reprennent
-// automatiquement leur valeur normale (99 €), pour ne jamais afficher un prix que la boutique n'applique plus.
+// automatiquement leur valeur normale (Show 79 €). Depuis le 03/12/2026 le Visualizer (69 €) et le Duo (109 €) sont écrits en dur dans les pages, pour ne jamais afficher un prix que la boutique n'applique plus.
 (function () {
   var END = Date.parse('2026-11-26T00:00:00Z');
   var lang = (document.documentElement.lang || 'en').slice(0, 2);
