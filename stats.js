@@ -92,6 +92,8 @@
       var product = m && BUY_PRODUCTS[m[1].toLowerCase()];
       if (href.indexOf('buy.stripe.com/eVqdRadek1LL5Al407bo402') !== -1) product = 'light-dj';   // Light DJ vendu par Stripe
       if (href.indexOf('buy.stripe.com/00w8wQ1vC0HHaUFeELbo400') !== -1) product = 'visualizer';
+      if (href.indexOf('buy.stripe.com/4gM9AU7U08a9bYJ8gnbo401') !== -1) product = 'show';
+      if (href.indexOf('buy.stripe.com/00wfZi2zG8a9faV407bo403') !== -1) product = 'duo';
       if (product) track('/buy-click/' + product + suffix);
     }
   });
