@@ -20,7 +20,7 @@
 <body>
   <main>
     <h1>Opening the checkout…</h1>
-    <p>You are being sent to the secure payment page for Velvet Visualizer (payment handled by Lemon Squeezy).</p>
+    <p>You are being sent to the secure payment page for Velvet Visualizer (payment handled by <span id="who">Lemon Squeezy</span>).</p>
     <p><a id="go" class="btn" href="https://velvetshow.lemonsqueezy.com/checkout/buy/9d48e0fc-d518-4ebb-9990-a52e0edfdc38">Continue to checkout</a></p>
     <p style="font-size:.85rem">Nothing happens? Click the button above.</p>
   </main>
@@ -31,8 +31,13 @@
     (function () {
       var link = document.getElementById('go');
       try {
-        var code = (new URLSearchParams(location.search).get('code') || '').replace(/[^A-Za-z0-9]/g, '').slice(0, 24);
-        if (code) link.href += '?checkout[discount_code]=' + code;
+        var params = new URLSearchParams(location.search);
+        var code = (params.get('code') || '').replace(/[^A-Za-z0-9]/g, '').slice(0, 24);
+        // Seules les versions qui savent lire les nouvelles clés (1.8.45 et après) envoient pay=stripe.
+        if (params.get('pay') === 'stripe') {
+          link.href = 'https://buy.stripe.com/00w8wQ1vC0HHaUFeELbo400' + (code ? '?prefilled_promo_code=' + code : '');
+          document.getElementById('who').textContent = 'Stripe';
+        } else if (code) link.href += '?checkout[discount_code]=' + code;
       } catch (e) { /* on garde le lien sans code */ }
       // Court délai pour laisser partir le comptage ; le lien reste cliquable si la redirection échoue.
       setTimeout(function () { location.replace(link.href); }, 700);
