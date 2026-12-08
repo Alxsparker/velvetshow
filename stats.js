@@ -90,6 +90,7 @@
       // part tout de suite vers la page de paiement (le comptage ne peut jamais empêcher d'acheter).
       var m = href.match(/lemonsqueezy\.com\/checkout\/buy\/([0-9a-f]{8})/i);
       var product = m && BUY_PRODUCTS[m[1].toLowerCase()];
+      if (href.indexOf('buy.stripe.com/eVqdRadek1LL5Al407bo402') !== -1) product = 'light-dj';   // Light DJ vendu par Stripe
       if (product) track('/buy-click/' + product + suffix);
     }
   });
