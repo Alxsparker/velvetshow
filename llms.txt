@@ -15,6 +15,9 @@
 - [Velvet Visualizer for beginners](https://velvetshow.app/visualizer-for-beginners.html): first 5 minutes with the Visualizer.
 - [Velvet Visualizer user guide](https://velvetshow.app/visualizer-guide.html): scene building, fixture library, Art-Net/sACN, MaestroDMX import, exports, licensing.
 - [MaestroDMX Visualizer for Mac](https://velvetshow.app/maestrodmx-visualizer): preview a MaestroDMX show in 3D over Art-Net.
+- [3D DMX visualizer for Mac](https://velvetshow.app/dmx-visualizer-mac): what a DMX visualizer is and what Velvet Visualizer does on macOS.
+- [Art-Net receiver for Mac](https://velvetshow.app/artnet-visualizer-mac): receive Art-Net and sACN live in 3D; MaestroDMX, SoundSwitch, QLC+.
+- [MadMapper alternative for DMX lighting](https://velvetshow.app/madmapper-alternative): previewing DMX lighting for concerts and events, compared with video-mapping tools.
 - [Stage lighting in 5 minutes](https://velvetshow.app/stage-lighting-in-5-minutes.html): beginner's guide to DMX, Art-Net, cues, connecting and troubleshooting.
 
 ## Comparisons and use cases
